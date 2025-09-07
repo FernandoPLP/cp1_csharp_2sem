@@ -8,7 +8,7 @@ namespace CandidatosData
         public ApplicationDbContext CreateDbContext(string[] args)
         {
             var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
-            optionsBuilder.UseOracle("User Id=rm99919;Password=291204;Data Source=oracle.fiap.com.br:1521/ORCL;");
+            optionsBuilder.UseOracle("User Id=rm99919;Password=senhaAlteradaParaPostarNoGit;Data Source=oracle.fiap.com.br:1521/ORCL;");
 
             return new ApplicationDbContext(optionsBuilder.Options);
         }
