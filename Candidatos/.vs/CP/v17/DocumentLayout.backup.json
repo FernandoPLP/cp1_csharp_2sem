@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\rm99919_produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\rm99919_produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\rm99919_fornecedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\rm99919_fornecedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\rm99919_pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\rm99919_pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosmodel\\rm99919_produtomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|solutionrelative:candidatosmodel\\rm99919_produtomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosmodel\\rm99919_pedidomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|solutionrelative:candidatosmodel\\rm99919_pedidomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosmodel\\rm99919_fornecedormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|solutionrelative:candidatosmodel\\rm99919_fornecedormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\irm99919_produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\irm99919_produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\irm99919_pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\irm99919_pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosdata\\migrations\\20250905214824_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|solutionrelative:candidatosdata\\migrations\\20250905214824_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosbusiness\\irm99919_fornecedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C238C39-6842-41D1-B9CD-D884D5C87855}|CandidatosBusiness\\CpBusiness.csproj|solutionrelative:candidatosbusiness\\irm99919_fornecedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosdata\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|solutionrelative:candidatosdata\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosdata\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A17947C-C357-4246-99B4-CAB8C06AC2E3}|CandidatosData\\CpData.csproj|solutionrelative:candidatosdata\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosapi\\candidatosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|solutionrelative:candidatosapi\\candidatosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|solutionrelative:candidatosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|solutionrelative:candidatosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosapi\\candidatosapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{709EE4DC-EA7A-4BAB-8496-740C3EE80C51}|CandidatosApi\\CandidatosApi.csproj|solutionrelative:candidatosapi\\candidatosapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\CandidatoModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CandidatosModel\\CandidatoModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\FuncionarioModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CandidatosModel\\FuncionarioModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|c:\\users\\labsfiap\\downloads\\aula_csharp\\aula_csharp\\candidatos\\candidatosmodel\\cpmodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7091AD09-2EE1-4D1D-A352-DA6F37FA50AA}|CandidatosModel\\CpModel.csproj|solutionrelative:candidatosmodel\\cpmodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RM99919_PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_PedidoService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\RM99919_PedidoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_PedidoService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\RM99919_PedidoService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:10:13.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RM99919_PedidoModel.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_PedidoModel.cs",
+              "RelativeDocumentMoniker": "CandidatosModel\\RM99919_PedidoModel.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_PedidoModel.cs",
+              "RelativeToolTip": "CandidatosModel\\RM99919_PedidoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T20:56:26.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RM99919_ProdutoModel.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_ProdutoModel.cs",
+              "RelativeDocumentMoniker": "CandidatosModel\\RM99919_ProdutoModel.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_ProdutoModel.cs",
+              "RelativeToolTip": "CandidatosModel\\RM99919_ProdutoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T20:57:01.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RM99919_FornecedorService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_FornecedorService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\RM99919_FornecedorService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_FornecedorService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\RM99919_FornecedorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:09:47.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RM99919_ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_ProdutoService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\RM99919_ProdutoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\RM99919_ProdutoService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\RM99919_ProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:10:39.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RM99919_FornecedorModel.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_FornecedorModel.cs",
+              "RelativeDocumentMoniker": "CandidatosModel\\RM99919_FornecedorModel.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\RM99919_FornecedorModel.cs",
+              "RelativeToolTip": "CandidatosModel\\RM99919_FornecedorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T20:55:41.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRM99919_ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_ProdutoService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\IRM99919_ProdutoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_ProdutoService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\IRM99919_ProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:17:05.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRM99919_PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_PedidoService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\IRM99919_PedidoService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_PedidoService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\IRM99919_PedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:16:44.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250905214824_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\Migrations\\20250905214824_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CandidatosData\\Migrations\\20250905214824_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\Migrations\\20250905214824_InitialCreate.cs",
+              "RelativeToolTip": "CandidatosData\\Migrations\\20250905214824_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:49:31.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CandidatosData\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CandidatosData\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:43:27.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRM99919_FornecedorService.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_FornecedorService.cs",
+              "RelativeDocumentMoniker": "CandidatosBusiness\\IRM99919_FornecedorService.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosBusiness\\IRM99919_FornecedorService.cs",
+              "RelativeToolTip": "CandidatosBusiness\\IRM99919_FornecedorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:13:38.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "CandidatosData\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosData\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "CandidatosData\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:43:26.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CandidatosApi.csproj",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\CandidatosApi.csproj",
+              "RelativeDocumentMoniker": "CandidatosApi\\CandidatosApi.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\CandidatosApi.csproj",
+              "RelativeToolTip": "CandidatosApi\\CandidatosApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T21:35:56.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\Program.cs",
+              "RelativeDocumentMoniker": "CandidatosApi\\Program.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\Program.cs",
+              "RelativeToolTip": "CandidatosApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:41:48.643Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CandidatosApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\appsettings.json",
+              "RelativeToolTip": "CandidatosApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T22:48:12.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CandidatosApi.http",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\CandidatosApi.http",
+              "RelativeDocumentMoniker": "CandidatosApi\\CandidatosApi.http",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosApi\\CandidatosApi.http",
+              "RelativeToolTip": "CandidatosApi\\CandidatosApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-02T22:41:52.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CpModel.csproj",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\CpModel.csproj",
+              "RelativeDocumentMoniker": "CandidatosModel\\CpModel.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\CpModel.csproj",
+              "RelativeToolTip": "CandidatosModel\\CpModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T23:46:27.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CandidatoModel.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\CandidatoModel.cs",
+              "RelativeDocumentMoniker": "CandidatosModel\\CandidatoModel.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\CandidatoModel.cs",
+              "RelativeToolTip": "CandidatosModel\\CandidatoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:43:17.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FuncionarioModel.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\FuncionarioModel.cs",
+              "RelativeDocumentMoniker": "CandidatosModel\\FuncionarioModel.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Downloads\\AULA_CSHARP\\AULA_CSHARP\\Candidatos\\CandidatosModel\\FuncionarioModel.cs",
+              "RelativeToolTip": "CandidatosModel\\FuncionarioModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T22:51:40.944Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

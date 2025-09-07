@@ -1,0 +1,12 @@
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\bin\Debug\net9.0\CpModel.deps.json
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\bin\Debug\net9.0\CpModel.dll
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\bin\Debug\net9.0\CpModel.pdb
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.AssemblyInfo.cs
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.sourcelink.json
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.dll
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\refint\CpModel.dll
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\CpModel.pdb
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosModel\obj\Debug\net9.0\ref\CpModel.dll

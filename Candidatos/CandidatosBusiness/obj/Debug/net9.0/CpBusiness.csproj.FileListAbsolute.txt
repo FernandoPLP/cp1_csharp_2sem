@@ -1,0 +1,6 @@
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.csproj.AssemblyReference.cache
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.AssemblyInfo.cs
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Downloads\AULA_CSHARP\AULA_CSHARP\Candidatos\CandidatosBusiness\obj\Debug\net9.0\CpBusiness.sourcelink.json
